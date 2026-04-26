@@ -1,0 +1,69 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+ font-family: Arial, sans-serif; 
+ background-color: #008080; 
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color:#c3c3c3;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h1 { color: black; margin-bottom: 20px; text-align: center; }
+
+
+.info-caja {
+    background-color: #e3f2fd;
+    border-left: 4px solid #818181;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.info-caja h3 { color: black; margin-bottom: 10px; }
+
+.btn-volver {
+    display: inline-block;
+    background-color: #ff9800;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+/* Celular */
+@media (max-width: 767px) {
+.contenedor {
+    margin: 120px auto;
+}
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+.contenedor {
+    margin: 120px auto;
+}
+}
+
+/* Notebook / Laptop */
+@media (min-width: 1024px) and (max-width: 1279px) {
+.contenedor {
+    margin: 20px auto;
+}
+}
+
+/* PC / Pantallas grandes */
+@media (min-width: 1280px) {
+.contenedor {
+    margin: 20px auto;
+}
+}
